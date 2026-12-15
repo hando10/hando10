@@ -1,7 +1,7 @@
 ## 안녕하세요, 김도한입니다 👋
 
-상명대학교 휴먼AI공학과에 재학 중입니다
-백엔드에 관심이 있고, 이것저것 직접 만들어보며 배우고 있습니다!
+상명대학교 휴먼AI공학과에 재학 중입니다.
+백엔드에 관심이 있고, 이것저것 직접 필요한 것들을 만듭니다....
 
 ### 🛠 기술 스택
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
