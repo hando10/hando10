@@ -10,7 +10,7 @@
 
 ### 📂 프로젝트
 - **[balju-app](https://github.com/hando10/balju-app)**: 발주 관리 웹앱
-- **[university_dormitory](https://github.com/hando10/university_dormitory)**: 대학교 기숙사 관련 프로젝트
+- **[university_dormitory](https://github.com/hando10/university_dormitory)**: 공공데이터로 대학가 기숙사·원룸 수급을 분석한 5인 팀 프로젝트 (부산대학교 담당)
 
 ### 📫 연락처
 [han66080@naver.com](mailto:han66080@naver.com)
