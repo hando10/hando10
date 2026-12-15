@@ -4,6 +4,8 @@
 백엔드에 관심이 있고, 이것저것 직접 만들어보며 배우고 있어요.
 
 ### 🛠 기술 스택
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ### 📂 프로젝트
