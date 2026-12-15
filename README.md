@@ -1,16 +1,14 @@
-## Hi there 👋
+## 안녕하세요, 김도한입니다 👋
 
-<!--
-**hando10/hando10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+상명대학교 휴먼AI공학과에 재학 중이에요.
+백엔드에 관심이 있고, 이것저것 직접 만들어보며 배우고 있어요.
 
-Here are some ideas to get you started:
+### 🛠 기술 스택
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 프로젝트
+- **[balju-app](https://github.com/hando10/balju-app)**: 발주 관리 웹앱
+- **[university_dormitory](https://github.com/hando10/university_dormitory)**: 대학교 기숙사 관련 프로젝트
+
+### 📫 연락처
+[han66080@naver.com](mailto:han66080@naver.com)
