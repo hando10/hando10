@@ -37,7 +37,6 @@
 
 <img src="https://raw.githubusercontent.com/hando10/university_dormitory/HEAD/cases/%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%99%EC%83%9D%EC%A0%90%EC%9C%A0%EC%9C%A8_%EC%A7%80%EB%8F%84.png" alt="부산대학교 주변 집계구별 20대 인구 중 20~24세 비율 지도" width="360">
 
-<sub>앱 화면은 모두 예시 데이터입니다.</sub>
 
 ### 📫 연락처
 [han66080@naver.com](mailto:han66080@naver.com)
